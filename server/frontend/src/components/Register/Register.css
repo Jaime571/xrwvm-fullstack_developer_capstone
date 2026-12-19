@@ -1,65 +1,194 @@
-.register_container{
-  display: flex;
-  flex-direction: column;
-  margin: auto;
-  margin-top: 2%;
-  background-color: darkturquoise;
-  min-width: 350px;
-  width: 30%;
+.register_page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background: #eef6f7;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #14272b;
 }
 
-.inputs{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.register_card {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    padding: 40px 36px 36px;
+    background: #ffffff;
+    border: 1px solid #d5e6e8;
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(20, 39, 43, 0.08);
 }
 
-.input{
-  display: flex;
-  flex-direction:row;
-  align-items: center;
+.register_close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.15s;
 }
 
-.input_field{
-  height:40px;
-  width:200px;
-  margin:.5cm;
-  font-size: medium;
+.register_close:hover {
+    background: #eef6f7;
 }
 
-.submit_panel{
-  display: flex;
-  flex-direction:column;
-  margin-top: 5%;
-  margin-bottom: 5%;
+.register_close img {
+    width: 16px;
+    height: 16px;
 }
 
-.submit{
-  margin-left: 30%;
-  margin-right: 30%;
-  cursor: pointer;
-  font-size: large;
-  color: rgb(97, 64, 128);
-  border-radius: 10px;
-  height:50px;
+.register_header h1 {
+    margin: 0 0 6px;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
 }
 
-.submit:hover {
-  background-color: wheat;
+.register_header p {
+    margin: 0 0 28px;
+    color: #4b6468;
+    font-size: 0.95rem;
 }
 
-.header{
-  font: 4em sans-serif;
-  color: white;
-  margin: .5cm;
+.register_form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
 }
 
-.img_icon{
-  width:40px;
-  margin:.1cm;
-  background-color:#0C9;
-  color:#FFF;
-  border-radius:50px;
-  text-align:center;
-  box-shadow: 2px 2px 3px #999;  
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.field_row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.field label {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.field_control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 12px;
+    height: 46px;
+    background: #f7fbfb;
+    border: 1.5px solid #cfe0e2;
+    border-radius: 10px;
+    transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.field_control:focus-within {
+    background: #ffffff;
+    border-color: #00a5b5;
+    box-shadow: 0 0 0 3px rgba(0, 165, 181, 0.2);
+}
+
+.field_icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    opacity: 0.55;
+}
+
+.field_control input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    font: inherit;
+    font-size: 0.95rem;
+    color: inherit;
+}
+
+.field_control input::placeholder {
+    color: #8aa0a4;
+}
+
+.toggle_password {
+    padding: 4px 6px;
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #007c8a;
+    cursor: pointer;
+}
+
+.toggle_password:hover {
+    background: #e2f3f5;
+}
+
+.form_error {
+    padding: 10px 12px;
+    background: #fdecec;
+    border: 1px solid #f3c1c1;
+    border-radius: 8px;
+    color: #9b1c1c;
+    font-size: 0.9rem;
+}
+
+.submit {
+    height: 48px;
+    margin-top: 4px;
+    background: #00a5b5;
+    border: 0;
+    border-radius: 10px;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.05s;
+}
+
+.submit:hover:not(:disabled) {
+    background: #008c9a;
+}
+
+.submit:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.register_close:focus-visible,
+.toggle_password:focus-visible,
+.submit:focus-visible {
+    outline: 3px solid rgba(0, 165, 181, 0.45);
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    .register_card {
+        padding: 32px 20px 24px;
+    }
+
+    .field_row {
+        grid-template-columns: 1fr;
+    }
 }
