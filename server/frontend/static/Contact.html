@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us</title>
+  <!-- Link the style sheets here -->
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    .contact-card {
+      width: 80%;
+      margin: auto;
+      margin-top: 5%;
+      padding: 2rem;
+    }
+
+    .contact-card h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-intro {
+      color: #444;
+      margin-bottom: 2rem;
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .contact-item {
+      flex: 1 1 220px;
+      border-left: 4px solid darkturquoise;
+      padding: 0.5rem 1rem;
+    }
+
+    .contact-item h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-item p {
+      margin: 0;
+      color: #333;
+    }
+
+    .contact-item a {
+      color: #007c8a;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div>
+    <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+      <div class="container-fluid">
+        <h2 style="padding-right: 5%;">Dealerships</h2>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+          aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarText">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" style="font-size: larger;" aria-current="page" href="/contact">Contact
+                Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="card contact-card">
+      <div class="banner" name="contact-header">
+        <h1>Contact Us</h1>
+        <p class="contact-intro">
+          Have a question about a car, a trade-in, or financing? Reach out to Best Cars dealership
+          and a member of our team will get back to you within one business day.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <h3>Visit us</h3>
+          <p>1250 Maple Avenue<br>Austin, TX 78701<br>United States</p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Call us</h3>
+          <p><a href="tel:+15125550142">(512) 555-0142</a></p>
+          <p>Sales: <a href="tel:+15125550177">(512) 555-0177</a></p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Email us</h3>
+          <p><a href="mailto:info@bestcars.example.com">info@bestcars.example.com</a></p>
+          <p><a href="mailto:sales@bestcars.example.com">sales@bestcars.example.com</a></p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Opening hours</h3>
+          <p>Mon–Fri: 9:00 am – 7:00 pm<br>Saturday: 10:00 am – 5:00 pm<br>Sunday: Closed</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
